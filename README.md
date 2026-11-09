@@ -7,35 +7,35 @@
 <!-- Current Projects: everything between the markers is rewritten by the automation -->
 <h2>🔭 What I'm actually working on</h2>
 <!-- ACTIVE:START -->
-### 🏋️ [BetterLifter](https://github.com/KauMah/betterlifter-site) 🔒 <sub>· active this week</sub>
+### 🏋️ [BetterLifter](https://github.com/KauMah/betterlifter-site) 🔒 <sub>· active last week</sub>
 An offline lifting tracker for iPhone, Mac and Apple Watch
 
-**Lately:** Better syncing of workout sets across devices<br>
-**Under the hood:** SwiftData stores workout states, App Intents drive cross-device updates, Live Activities show real-time progress on watch<br>
-**Built with:** `Swift` `SwiftUI` `SwiftData` `App Intents` `WidgetKit` `Image Playground` `Live Activities` `HealthKit` `Swift Charts`
+**Lately:** Offline sync for workout sets<br>
+**Under the hood:** SwiftData holds workout states, App Intents push changes between devices, and Live Activities show progress on the watch<br>
+**Built with:** `Swift` `Python` `SwiftUI` `SwiftData` `App Intents` `WidgetKit` `Swift Charts` `Image Playground` `HealthKit`
 
-### ⛳ Swing Analyzer 🔒 <sub>· active this week</sub>
+### ⛳ Swing Analyzer 🔒 <sub>· active 2 weeks ago</sub>
 Turning my golf swing into feedback I can actually use
 
 **Lately:** Measuring swings without a ball<br>
 **Under the hood:** Swift handles real-time frame tracking, while Metal manages sensor tilt and spatial mapping to align club with ball in 3D space<br>
 **Built with:** `Swift` `Python` `SwiftUI` `AVFoundation` `Vision` `Apple Watch` `RealityKit` `ARKit` `Metal`
 
-### 🛠️ [untangle](https://github.com/KauMah/untangle) <sub>· active this week</sub>
+### 🛠️ [untangle](https://github.com/KauMah/untangle) <sub>· active 2 weeks ago</sub>
 Brain-dump task organizer for iPhone and Mac: splits rambling into a task tree, prioritizes Work and Personal separately, undo for everything, plus a CLI for Claude Code
 
 **Lately:** Better sync for notes and tasks<br>
 **Under the hood:** Swift handles local data flow while App Intents manage cross-app links, letting the system track changes without centralizing every step<br>
 **Built with:** `Swift` `SwiftUI` `App Intents` `AVFoundation` `Apple Foundation Models`
 
-### 📡 esp-interface 🔒 <sub>· active this week</sub>
+### 📡 esp-interface 🔒 <sub>· active 2 weeks ago</sub>
 Controlling small hardware gadgets from my phone
 
 **Lately:** New firmware and app structure for direct control<br>
 **Under the hood:** Swift and C code talks to ESP-IDF via NimBLE, letting the phone command the device over air without wires, using real-time radio channels<br>
 **Built with:** `Swift` `C` `ESP-IDF` `SwiftUI` `Core Bluetooth` `FreeRTOS` `Network.framework` `NimBLE`
 
-<sub>🔒 = private repo. Updated automatically from my commit activity · last refreshed 2026-10-24</sub>
+<sub>🔒 = private repo. Updated automatically from my commit activity · last refreshed 2026-11-08</sub>
 <!-- ACTIVE:END -->
 
 <!-- Earlier projects: salvaged from the old "currently working on" list -->
