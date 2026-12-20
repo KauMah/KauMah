@@ -7,28 +7,14 @@
 <!-- Current Projects: everything between the markers is rewritten by the automation -->
 <h2>🔭 What I'm actually working on</h2>
 <!-- ACTIVE:START -->
-### 🏋️ [BetterLifter](https://github.com/KauMah/betterlifter-site) 🔒 <sub>· active last week</sub>
+### 🏋️ [BetterLifter](https://github.com/KauMah/betterlifter-site) 🔒 <sub>· active 3 weeks ago</sub>
 An offline lifting tracker for iPhone, Mac and Apple Watch
 
 **Lately:** Sharer control and sync clarity<br>
 **Under the hood:** SwiftData tracks workout states, App Intents relay updates between devices, and Live Activities show progress on the watch<br>
 **Built with:** `Swift` `Python` `SwiftUI` `SwiftData` `App Intents` `WidgetKit` `Swift Charts` `Image Playground` `HealthKit`
 
-### 🛠️ [remote-pointer](https://github.com/KauMah/remote-pointer) <sub>· active 3 weeks ago</sub>
-Turn a 1st-gen Siri Remote (A1513) into a gyro air-mouse for macOS — motion unlocked over Bluetooth HID, no extra hardware
-
-**Lately:** Fineer motion control and macOS compatibility<br>
-**Under the hood:** Uses Swift and C to interpret HID commands over Bluetooth, waking up hidden sensors and routing inputs through a virtual interface<br>
-**Built with:** `Swift` `C` `AVFoundation` `Network.framework`
-
-### 🛠️ [untangle](https://github.com/KauMah/untangle) <sub>· active 2 weeks ago</sub>
-Brain-dump task organizer for iPhone and Mac: splits rambling into a task tree, prioritizes Work and Personal separately, undo for everything, plus a CLI for Claude Code
-
-**Lately:** Sharper rules for checks and CLI flow<br>
-**Under the hood:** Swift manages local updates while App Intents handle shared links, letting the system notice shifts without central control<br>
-**Built with:** `Swift` `SwiftUI` `App Intents` `AVFoundation` `Apple Foundation Models`
-
-<sub>🔒 = private repo. Updated automatically from my commit activity · last refreshed 2026-12-06</sub>
+<sub>🔒 = private repo. Updated automatically from my commit activity · last refreshed 2026-12-20</sub>
 <!-- ACTIVE:END -->
 
 <!-- Earlier projects: salvaged from the old "currently working on" list -->
